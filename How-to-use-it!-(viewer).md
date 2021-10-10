@@ -23,3 +23,7 @@ Since we are using uberduck, there are thousands upon thousands of voices to cho
 4. Use that voice code (for example `kanye-west-rap` or `drake`) in your TTS message.
 
 ### Note: Include () if a voice ID includes that.
+
+
+## Errors/Fails
+If a voice/message that you donated didn't sound right, or the TTS request failed, you can politely ask your streamer to redo your message with the `Test TTS` box on the UI. Of course, don't be annoying about it, and if they say no, don't get butthurt, but it is an option.
