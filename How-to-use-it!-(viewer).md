@@ -1,8 +1,9 @@
-# How to use the AI TTS
-### From a donator's prospective.
-
 ## ⚠️ Disclaimer: **DO NOT** use the `:` character in your message.
 ### We use the `:` character to parse your Voice+Message, so **do NOT** use that character in your message, or else your TTS message will not work.
+
+-----
+# How to use the AI TTS
+### From a donator's prospective.
 
 AI TTS uses the [uberduck.ai API](https://uberduck.ai/#mode=tts-basic), which basically means there are a **TON** of voices you can use with this bot. There is a known issue at the moment where some voices don't load on the first time, so we are sorry if this happens, but this is a warning that this happens (https://github.com/mmattDonk/AI-TTS-Donations/issues/17).
 
