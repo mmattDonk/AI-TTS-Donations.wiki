@@ -31,3 +31,11 @@ Since we are using uberduck, there are thousands upon thousands of voices to cho
 
 ## Errors/Fails
 If a voice/message that you donated didn't sound right, or the TTS request failed, you can politely ask your streamer to redo your message with the `Test TTS` box on the UI. Of course, don't be annoying about it, and if they say no, don't get butthurt, but it is an option.
+
+
+# New Features!
+As of 2.0.0, multiple voices are now available! All you have to do is separate each voice by doing `||`.
+For example:
+```
+ninja: hello everyone || spongebob: me next, me next! || pokimane: ratio
+```
