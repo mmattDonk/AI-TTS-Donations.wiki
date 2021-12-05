@@ -34,6 +34,8 @@ If a voice/message that you donated didn't sound right, or the TTS request faile
 
 
 # New Features!
+
+## Multiple Voices
 As of 2.0.0, multiple voices are now available! All you have to do is separate each voice by doing `||`.
 For example:
 ```
