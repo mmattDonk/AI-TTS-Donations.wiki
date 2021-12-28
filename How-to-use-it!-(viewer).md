@@ -1,7 +1,3 @@
-## ⚠️ Disclaimer: **DO NOT** use the `:` character in your message.
-### We use the `:` character to parse your Voice+Message, so **do NOT** use that character in your message, or else your TTS message will not work.
-
------
 # How to use the AI TTS
 ### From a donator's prospective.
 
@@ -30,7 +26,9 @@ Since we are using uberduck, there are thousands upon thousands of voices to cho
 
 
 ## Errors/Fails
-If a voice/message that you donated didn't sound right, or the TTS request failed, you can politely ask your streamer to redo your message with the `Test TTS` box on the UI. Of course, don't be annoying about it, and if they say no, don't get butthurt, but it is an option.
+If a voice/message that you donated didn't sound right, or the TTS request failed, you can politely ask your streamer to redo your message with the `Test TTS` box on the UI. Of course, don't be annoying about it, and if they say no, don't get butthurt, but it is an option. 
+
+Another error that is somewhat common is that you include a `:` inside of your message, when its not being used to separate a voice and a message. This is why you **should not** use the `:` character inside of your message when you aren't separating a voice and a message.
 
 
 # New Features!
@@ -40,4 +38,12 @@ As of 2.0.0, multiple voices are now available! All you have to do is separate e
 For example:
 ```
 ninja: hello everyone || spongebob: me next, me next! || pokimane: ratio
+```
+
+## Playsounds!
+As of version 2.1.0+, playsounds are now available in the AI TTS Donations program! You separate voices and playsounds still by using `||`! Right now, all of the playsounds are from the first 99 playsounds [here](https://www.101soundboards.com/boards/34989-tts-sounds) (all of the ones highlighted in purple/blue at the top).
+
+Example:
+```
+ninja: hey guys! i'm ninja real ninja. || (1) || ninja: that's no good! || spongebob: sonic!
 ```
