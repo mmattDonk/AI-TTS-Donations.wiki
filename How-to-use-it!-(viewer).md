@@ -41,7 +41,7 @@ ninja: hello everyone || spongebob: me next, me next! || pokimane: ratio
 ```
 
 ## Playsounds!
-As of version 2.1.0+, playsounds are now available in the AI TTS Donations program! You separate voices and playsounds still by using `||`! Right now, all of the playsounds are from the first 99 playsounds [here](https://www.101soundboards.com/boards/34989-tts-sounds) (all of the ones highlighted in purple/blue at the top).
+As of version 2.1.0+, playsounds are now available in the AI TTS Donations program! You separate voices and playsounds still by using `||`! Right now, all of the playsounds are from the first 99 playsounds [here](https://www.101soundboards.com/boards/34989-tts-sounds) (all of the ones highlighted in purple/blue at the top. also ignore the instructions on that page, and use the instructions on this one).
 
 Example:
 ```
