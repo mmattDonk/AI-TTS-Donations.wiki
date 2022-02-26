@@ -37,7 +37,7 @@ Another error that is somewhat common is that you include a `:` inside of your m
 As of 2.0.0, multiple voices are now available! All you have to do is separate each voice by doing `||`.
 For example:
 ```
-ninja: hello everyone || spongebob: me next, me next! || pokimane: ratio
+ninja: hello everyone || spongebob: me next, me next! || kanye-west-rap: ratio
 ```
 
 ## Playsounds!
@@ -46,4 +46,35 @@ As of version 2.1.0+, playsounds are now available in the AI TTS Donations progr
 Example:
 ```
 ninja: hey guys! i'm ninja real ninja. || (1) || ninja: that's no good! || spongebob: sonic!
+```
+
+## Voice Effects!
+As of version 2.4.0+, voice effects are now available for the AI TTS! Here is how they work:
+
+The current voice effects are:
+```
+reverb: Adds reverb to the TTS
+pitchup: Pitches the TTS up
+pitchdown: Pitches the TTS down
+loud: Makes the TTS loud
+android: Makes the TTS sound compressed
+autotune: Makes the TTS have a pseudo-autotune effect (not very good right now to be honest)
+phone: Makes the TTS sound like its on the phone
+```
+
+You can use these by adding a `.` to the end of the voice, then adding the effect, like this: `drake.pitchup` or `kanye-west-rap.reverb`
+
+### ⚠️ Twitch (and some bots) do think that these are URLs being inputted into chat, make sure you *at least* disable the Twitch automatic censoring of URLs. If a bot times out links, the TTS will still go through.
+
+Example:
+
+```
+kanye-west-rap.pitchup: why do i wound like this??? || drake.pitchdown: i don't really know kanye? || (1) || spongebob.loud: AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+```
+
+You can also chain together these effects! Like this: `drake.pitchup.reverb` or `spongebob.pitchup.loud`
+
+Example:
+```
+kanye-west-rap.pitchup.reverb: woah we are in a big room and my voice sounds so high || drake.pitchdown.reverb: yeah? well we are in the same room and my voice sounds lower || spongebob.reverb.loud: i am in the same room but i am really loud. i am going to scream now. AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 ```
