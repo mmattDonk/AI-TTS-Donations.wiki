@@ -60,6 +60,7 @@ loud: Makes the TTS loud
 android: Makes the TTS sound compressed
 autotune: Makes the TTS have a pseudo-autotune effect (not very good right now to be honest)
 phone: Makes the TTS sound like its on the phone
+muffled: Makes the TTS sound like its muffled.
 ```
 
 You can use these by adding a `.` to the end of the voice, then adding the effect, like this: `drake.pitchup` or `kanye-west-rap.reverb`
