@@ -79,3 +79,33 @@ Example:
 ```
 kanye-west-rap.pitchup.reverb: woah we are in a big room and my voice sounds so high || drake.pitchdown.reverb: yeah? well we are in the same room and my voice sounds lower || spongebob.reverb.loud: i am in the same room but i am really loud. i am going to scream now. AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 ```
+
+## Fakeyou.com support.
+In addition to Uberduck, we now support Fakeyou! (As of v2.5.0+) This means that you can use an extensive library of new voices!
+
+Right now, the voice IDs are a little weird, but they are pretty easy to get once you learn how to do it once.
+
+### How to get voice IDs on Fakeyou
+1. Go to [fakeyou.com](https://fakeyou.com) and find a voice you'd like!
+2. Once you chose a voice, click the "See more details about 'Voice' model by 'Username'".
+![Fakeyou.com](https://user-images.githubusercontent.com/30363562/156086311-526456d3-4563-46b8-8a9e-73f23483f4f1.png)
+3. In the URL, copy the ID after the / ****INCLUDE THE TM:**
+![image](https://user-images.githubusercontent.com/30363562/156086486-72c96e6a-24df-4ede-a8f4-f5197085eed3.png)
+4. Use that as the Voice ID!
+
+Example:
+```
+TM:rtyasywg9zb7: This is Android 18, I have no clue what this character is, but don't flame me for it
+```
+
+It, of course, also supports Uberduck voices at the same time
+
+```
+TM:rtyasywg9zb7: Hi spongebob from Uberduck || spongebob: Hi weird ID from FakeYou
+```
+
+And, works with playsounds + voice effects
+
+```
+TM:rtyasywg9zb7.loud: AAAAAAAAAAAAAAAAAAAAAAAAAA || spongebob.loud: dude that's my thing || (1)
+```
