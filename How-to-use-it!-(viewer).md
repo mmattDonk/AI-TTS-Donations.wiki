@@ -24,13 +24,6 @@ Since we are using uberduck, there are thousands upon thousands of voices to cho
 
 ### Note: Include () if a voice ID includes that.
 
-
-## Errors/Fails
-If a voice/message that you donated didn't sound right, or the TTS request failed, you can politely ask your streamer to redo your message with the `Test TTS` box on the UI. Of course, don't be annoying about it, and if they say no, don't get butthurt, but it is an option. 
-
-Another error that is somewhat common is that you include a `:` inside of your message, when its not being used to separate a voice and a message. This is why you **should not** use the `:` character inside of your message when you aren't separating a voice and a message.
-
-
 # New Features!
 
 ## Multiple Voices
