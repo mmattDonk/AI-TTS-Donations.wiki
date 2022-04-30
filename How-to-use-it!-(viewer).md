@@ -1,7 +1,7 @@
 # How to use the AI TTS
 ### From a donator's prospective.
 
-AI TTS uses the [uberduck.ai API](https://uberduck.ai/#mode=tts-basic), which basically means there are a **TON** of voices you can use with this bot.
+AI TTS uses the [uberduck.ai API](https://app.uberduck.ai/speak#mode=tts-basic), which basically means there are a **TON** of voices you can use with this bot.
 
 ## Syntax:
 ```
@@ -17,9 +17,9 @@ drake: Hello the Twitch Chat on Twitch.tv
 ## Voices:
 Since we are using uberduck, there are thousands upon thousands of voices to choose, while some of them do work (and work very well), some of them don't, so you can test them out on the uberdank website before you donate :)
 
-1. Head on over to [uberduck.ai](https://uberduck.ai/)
+1. Head on over to [uberduck.ai](https://app.uberduck.ai/speak#mode=tts-basic)
 2. Choose a voice! (There is a drop down for a category and the voice itself)
-3. After testing the voice in the browser, the URL should say something along the lines of `https://uberduck.ai/#voice=<voice here>`
+3. After testing the voice in the browser, the URL should say something along the lines of `https://app.uberduck.ai/#voice=<voice here>`
 4. Use that voice code (for example `kanye-west-rap` or `drake`) in your TTS message.
 
 ### Note: Include () if a voice ID includes that.
