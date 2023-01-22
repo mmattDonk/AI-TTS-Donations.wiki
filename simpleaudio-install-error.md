@@ -1,3 +1,10 @@
+# This is an old article for the legacy AI TTS Donations bot
+## This bot is no longer maintained, please switch to [Solrock](https://solrock.mmattdonk.com)
+
+
+
+
+
 If you get an pretty big red error after typing `pip install simpleaudio` into a terminal (when switching to it for the new v2.0.0+ update), this means you don't have Visual C++ 14, which simpleaudio needs to install.
 
 To install Visual C++ 14, follow these steps.
